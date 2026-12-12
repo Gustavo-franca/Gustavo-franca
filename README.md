@@ -1,48 +1,39 @@
-### Fala Galera, Eu sou o Gustavo França 👋
+# Hi, I'm Gustavo França 👋
 
+### Sr. Software Engineer @ Mercado Livre
 
-## Eu Sou Desenvolvedor e Estudante
+I build backend systems and I'm now focused on a new mission:
 
-- 🔭 Trabalho no [Mercado Livre ][website]!
+> **Building and democratizing AI solutions in Latin America** — making artificial intelligence accessible, practical, and useful for people and businesses across our region.
 
+*Construir e democratizar soluções de IA na América Latina.*
 
-### Siga me nas redes:
+---
 
-[<img align="left" alt="Gustavo França | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin] [<img align="left" alt="Gustavo França | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+## 🎯 What I'm focused on
 
-<br />
+- 🤖 **AI solutions for Latin America** — practical, accessible, real-world impact
+- 🧩 **Backend & microservices** — APIs and distributed systems that scale
+- 🌎 **Democratizing technology** — tools that empower people, not just big companies
+- 📚 **Always learning** — currently exploring AI agents and intelligent automation
 
-### Linguagens e Ferramentas:
+## 🛠️ What really matters
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
+Tools change. Problems matter.
 
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
+I don't fall in love with a stack — I choose **the best tools to build the best solution for big problems**. Languages, frameworks, and platforms are means, not ends. What counts is impact: systems that scale, products people actually use, and technology that reaches everyone.
 
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
+## 🚀 Featured work
 
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
+- **[Infinite Conquer](https://github.com/Gustavo-franca/infiniteconquer)** — open-source game API in Go
+- **[Simple E-commerce](https://github.com/Gustavo-franca/microsservices-simple-eccomerce)** — microservices system: product, cart, and purchase APIs with a TypeScript frontend
+- **[Design Patterns & Paradigms](https://github.com/Gustavo-franca/padroes-de-projeto-e-paradigmas-de-programacao)** — concepts and examples in Java
 
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
+## 📫 Connect with me
 
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="Golang" width="26px" src="https://github.com/rfyiamcool/golang_logo/blob/master/png/golang_1.png" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavocfranca/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/gustacfranca/)
 
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
+---
 
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-
-<br />
-<br />
-
-[website]: https://www.mercadolivre.com.br/
-
-
-[instagram]: https://instagram.com/gustacfranca/
-[linkedin]: https://www.linkedin.com/in/gustavocfranca/
-
+*Let's build AI that works for Latin America.* 🇧🇷🌎
